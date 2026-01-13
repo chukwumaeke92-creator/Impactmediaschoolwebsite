@@ -6,12 +6,29 @@ const galleryImages = Array.from({ length: 24 }, (_, i) => `/assets/gallery/${i 
 
 const testimonials = [
     {
-        quote: "The training changed everything for me. I now serve confidently in my church media team.",
-        author: "Ruth, Uyo"
+        quote: "Before this training, OBS looked very complicated to me. The OBS for Beginners class broke everything down step by step. I can now set up scenes, add sources, and record or stream without stress. This class was very helpful.",
+        author: "Gloria Johnson",
+        role: "Trainee"
     },
     {
-        quote: "From zero to livestreaming every Sunday. Thank you IMS!",
-        author: "Peter, Benin City"
+        quote: "The live streaming classes at Impact Media School really opened my eyes to how professional streaming works. I now understand camera setup, streaming flow, and how to go live confidently. The training was practical and easy to follow.",
+        author: "Rawlings Okigbo",
+        role: "Trainee"
+    },
+    {
+        quote: "Impact Media School has really impacted my media journey. The trainings are clear, practical, and beginner-friendly. I appreciate the dedication of the instructors and the supportive learning environment.",
+        author: "Melody Uchechukwu",
+        role: "Trainee"
+    },
+    {
+        quote: "The Social Media Management training helped me understand content planning, consistency, and audience engagement. I’ve started applying what I learned, and I can already see improvement in how I manage pages.",
+        author: "Baribe Betty",
+        role: "Trainee"
+    },
+    {
+        quote: "Impact Media School has helped me grow in content creation. I now understand how to create purposeful content and present it better online. The classes are well-structured and practical.",
+        author: "Thomas D. Wiah",
+        role: "Trainee"
     }
 ];
 

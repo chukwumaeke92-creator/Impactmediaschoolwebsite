@@ -43,10 +43,11 @@ export default function UpcomingEvents() {
                             <div className="text-center">
                                 <h4 className="font-heading text-2xl mb-4">Training Breakdown</h4>
                                 <ul className="text-left space-y-2 text-gray-300">
-                                    <li>• Hands-on Camera Workshops</li>
-                                    <li>• Livestreaming Setup & Optimization</li>
-                                    <li>• Audio Engineering Basics</li>
-                                    <li>• Creative Directing</li>
+                                    <li>• Camera Operation & Videography with Editing</li>
+                                    <li>• Live Streaming & Broadcast Production</li>
+                                    <li>• Social Media Management & Digital Evangelism</li>
+                                    <li>• Photography + Photo Editing</li>
+                                    <li>• AI Tools for Church Media</li>
                                 </ul>
                             </div>
                         </div>

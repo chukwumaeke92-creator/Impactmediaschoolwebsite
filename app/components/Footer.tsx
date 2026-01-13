@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, Mail, MapPin, Youtube, Facebook, Instagram, Heart, HandHelping } from "lucide-react";
 
 export default function Footer() {
@@ -18,7 +19,7 @@ export default function Footer() {
                         Support our mission to train more media ministers across Africa and beyond.
                     </p>
 
-                    <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                    <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto mb-12">
                         <div className="bg-white/5 p-6 rounded-xl border border-white/10 hover:bg-brand-blue/20 hover:border-brand-accent/50 transition-all duration-300 cursor-pointer group/card">
                             <Heart className="w-8 h-8 text-brand-accent mx-auto mb-4 group-hover/card:scale-110 transition-transform" />
                             <h3 className="text-xl font-bold text-white mb-2">Donate</h3>
@@ -37,13 +38,30 @@ export default function Footer() {
                             <p className="text-sm text-gray-400">Bring training to your city.</p>
                         </div>
                     </div>
+
+                    <Link
+                        href="https://wa.me/2348071980955"
+                        target="_blank"
+                        className="inline-flex items-center gap-2 px-8 py-4 bg-[#25D366] text-white font-bold uppercase tracking-wider hover:bg-[#128C7E] transition-colors rounded-full shadow-lg hover:shadow-xl hover:-translate-y-1 transform duration-300"
+                    >
+                        <Phone className="w-5 h-5 fill-current" />
+                        Chat on WhatsApp
+                    </Link>
                 </div>
 
                 <div className="grid md:grid-cols-3 gap-12 mb-12 border-t border-white/10 pt-16 text-center md:text-left">
 
                     {/* Brand */}
                     <div className="flex flex-col items-center md:items-start">
-                        <h2 className="font-heading text-3xl font-bold mb-6 text-brand-blue bg-white inline-block px-2">IMPACT MEDIA</h2>
+                        <div className="mb-6 bg-white p-2 rounded-lg inline-block">
+                            <Image
+                                src="/assets/images/logo.png"
+                                alt="Impact Media School"
+                                width={200}
+                                height={80}
+                                className="h-12 w-auto object-contain"
+                            />
+                        </div>
                         <p className="text-gray-400 mb-6">
                             Shaping Media Excellence Through Training and Purpose.
                         </p>
@@ -83,10 +101,10 @@ export default function Footer() {
                                 <Mail className="w-5 h-5 text-brand-accent shrink-0 mt-1" />
                                 <span>admin@impactmediaschool.org</span>
                             </li>
-                            <li className="flex items-start gap-4 text-gray-400">
+                            {/* <li className="flex items-start gap-4 text-gray-400">
                                 <MapPin className="w-5 h-5 text-brand-accent shrink-0 mt-1" />
                                 <span>Warri, Delta State (Next Event)</span>
-                            </li>
+                            </li> */}
                         </ul>
                     </div>
                 </div>
